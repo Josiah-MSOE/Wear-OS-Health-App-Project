@@ -1,0 +1,31 @@
+# us-10
+.gradle
+build/
+app/build/
+*.class
+
+# JetBrains files to ignore
+/local.properties
+.idea/**/workspace.xml
+.idea/**/libraries
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.DS_Store
+
+# microsoft temp files
+~*
+
+# Mac, Windows junk files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+
+# us-10
+local.properties
